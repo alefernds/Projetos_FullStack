@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Jogo de Adivinhação</h1>
+    <p>Digite um número de 0 a 99:</p>
+    <input type="number" id="guessInput">
+    <button onclick="checkGuess()">Testar</button>
+
+    <h1 id="Info"></h1>
+
+    <h2>Números digitados:</h2>
+    <p>Menores que o número aleatório:</p>
+    <ul id="menorLista"></ul>
+    <p>Maiores que o número aleatório:</p>
+    <ul id="maiorLista"></ul>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
